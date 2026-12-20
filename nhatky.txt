@@ -1,0 +1,17 @@
+NHAT KY LOI - DU AN QUIZ TRAC NGHIEM C++
+
+1. Loi: PowerShell bao "'g++' is not recognized as the name of a cmdlet..."
+   Mo ta: Khi chay lenh bien dich g++ -std=c++11 main.cpp -o quiz tren Windows PowerShell, may khong tim thay trinh bien dich g++ do chua cai MinGW-w64 hoac chua them vao bien moi truong PATH, dong thoi terminal dang dung o thu muc Downloads thay vi thu muc Game chua code.
+   Cach sua: Chuyen sang su dung GitHub Codespaces (da co san trinh bien dich g++ va terminal Linux) de bien dich, chay thu va quan ly code. Khi dung tren Windows, can kiem tra dung thu muc chua file (cd vao thu muc con) va cai dat/them MinGW bin vao PATH.
+
+2. Loi: Ten file bi an phan mo rong hoac dinh ky tu xuong dong Windows ('\r')
+   Mo ta: Tren Windows, File Explorer mac dinh an duoi file nen de luu nham thanh main.cpp.txt hoac cauhoi.txt.txt. Ngoai ra, khi doc file text duoc tao tren Windows bang getline() tren moi truong Linux (Codespaces), cuoi dong co the dinh ky tu '\r' lam sai lech khi so sanh chuoi va dap an.
+   Cach sua: Bat "File name extensions" trong File Explorer de kiem tra dung ten file. Trong code C++, viet ham lamSachChuoi() de loai bo khoang trang thua, '\t' va ky tu '\r' o dau va cuoi moi dong doc tu file.
+
+3. Loi: Nhap chuoi sau khi nhap so menu bi troi lenh getline() va nhap sai kieu du lieu
+   Mo ta: Trong menu chinh dung cin >> luaChon de nhap so, neu nguoi dung nhap xong nhan Enter thi ky tu '\n' van con trong bo dem cin khien lan goi getline() nhap ten nguoi choi o buoc sau bi bo qua. Neu nguoi dung lo nhap chu thay vi so thi vong lap menu se bi lap vo han.
+   Cach sua: Sau khi doc luaChon thanh cong bang cin >> luaChon, goi cin.ignore(10000, '\n') de xoa bo dem. Trong nhanh else khi cin bi loi, goi cin.clear() va cin.ignore(10000, '\n') roi yeu cau nguoi dung nhap lai mot so tu 0 den 3.
+
+4. Loi: Suyt commit ca file thuc thi (quiz) len GitHub
+   Mo ta: Sau khi bien dich tren Codespaces, file binary "quiz" xuat hien trong thu muc du an va hien o muc Untracked (U) trong Source Control. Theo yeu cau de bai, khong duoc nop file thuc thi hay file tam len repository.
+   Cach sua: Xoa file binary bang lenh "rm -f quiz" truoc khi git add/commit, chi dua cac file ma nguon va du lieu can thiet (main.cpp, cauhoi.txt, bangxephang.txt, README.md, nhatky.txt) len GitHub.
