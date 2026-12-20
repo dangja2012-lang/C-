@@ -1,0 +1,60 @@
+Thu do cua Viet Nam la gi?
+A. Hue
+B. Ha Noi
+C. Da Nang
+D. Hai Phong
+B
+Trai Dat quay quanh thien the nao?
+A. Mat Trang
+B. Sao Hoa
+C. Mat Troi
+D. Sao Kim
+C
+Trong C++, kieu du lieu nao thuong dung de luu so thuc co do chinh xac cao?
+A. int
+B. char
+C. bool
+D. double
+D
+Ngon ngu lap trinh C++ do ai phat trien?
+A. Bjarne Stroustrup
+B. Dennis Ritchie
+C. Guido van Rossum
+D. James Gosling
+A
+Dai duong lon nhat tren Trai Dat la gi?
+A. Dai Tay Duong
+B. An Do Duong
+C. Thai Binh Duong
+D. Bac Bang Duong
+C
+Trong C++, ky hieu nao dung de ket thuc mot cau lenh?
+A. Dau phay (,)
+B. Dau cham phay (;)
+C. Dau hai cham (:)
+D. Dau cham (.)
+B
+Nuoc soi o bao nhieu do C o ap suat tieu chuan?
+A. 50 do C
+B. 80 do C
+C. 100 do C
+D. 120 do C
+C
+Hanh tinh nao gan Mat Troi nhat trong He Mat Troi?
+A. Sao Thuy
+B. Sao Kim
+C. Trai Dat
+D. Sao Hoa
+A
+Trong C++, vong lap nao luon thuc hien than vong lap it nhat mot lan?
+A. for
+B. while
+C. do-while
+D. switch
+C
+So nguyen to nho nhat la so nao?
+A. 0
+B. 1
+C. 2
+D. 3
+C
